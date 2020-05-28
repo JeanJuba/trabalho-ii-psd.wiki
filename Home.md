@@ -1,19 +1,20 @@
---- MOVIMENTACÕES ---  
+--- MOVIMENTACÕES ---
 
-LOAD [REG] [MEM] 
-opcode reg mem 
-0000 xxxxxx xxxxxx  
+LOAD [REG] [MEM]
+opcode reg mem
+0000 xxxxxx xxxxxx
 
-STORE [MEM] [REG] 
-opcode mem reg 
-0001 xxxxxx xxxxxx 
- 
-MOVE [REG1] [REG2] 
-opcode reg reg 
+STORE [MEM] [REG]
+opcode mem reg
+0001 xxxxxx xxxxxx
+
+MOVE [REG1] [REG2]
+opcode reg reg
 0010 xxxxxx xxxxxx
-   
 
---- OPERAÇÕES ---  
+
+--- OPERAÇÕES ---
+
 ADD [REG1] [REG2] [REG3]
 opcode reg1 reg2 reg3
 0011 xxxx xxxx xxxx
@@ -33,7 +34,7 @@ opcode reg1 reg2 reg3
 
 --- BRANCHES ---
 
-BRANCH [MEM] 
+BRANCH [MEM]
 opcode mem
 0111 xxxxxxxxxxxx
 
@@ -47,7 +48,12 @@ opcode mem
 
 
 --- OUTROS ---
-NOP  1010 xxxxxxxxxxxx
-HALT 
+NOP 
+1010 xxxxxxxxxxxx
+
+HALT
 1011 xxxxxxxxxxxx
 1111 xxxxxxxxxxxx
+
+
+
