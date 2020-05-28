@@ -2,7 +2,7 @@
 
 LOAD [REG] [MEM]
 opcode reg mem
-0000 xxxxxx xxxxxx
+ 0000 xxxxxx xxxxxx
 
 STORE [MEM] [REG]
 
